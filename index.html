@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Global Sports International — sports equipment and solutions for India and Oman. A Jagwani Group company.">
+<meta name="theme-color" content="#0b2638">
+<title>Global Sports International | Play. Grow. Inspire.</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* GSI brand application — retaining the PAS v19 layout, type scale, spacing and palette. */
+.brand{display:flex;align-items:center;min-width:190px}
+.brand img{width:auto;height:70px;max-width:190px;object-fit:contain;display:block}
+.hero{background:var(--navy2)}
+.hero-slide{background:radial-gradient(ellipse at 78% 42%,rgba(243,107,50,.22),transparent 31%),linear-gradient(115deg,#071b2a 0%,#0b2638 58%,#123b52 100%)}
+.hero-overlay{background:linear-gradient(90deg,rgba(5,21,32,.88) 0%,rgba(5,21,32,.48) 62%,rgba(5,21,32,.18) 100%),linear-gradient(0deg,rgba(5,21,32,.5),transparent 45%)}
+.hero-content h1{max-width:950px}
+.cap-card.abstract-card{min-height:270px}
+.cap-card.abstract-card .abstract-mark{font-size:54px;margin-bottom:20px}
+.cap-card.abstract-card p{max-width:260px}
+.gsi-note{color:#aebfc8;font-size:13px;max-width:650px;margin-top:22px}
+.sport-focus{background:#f3f5f5}
+.sport-focus .section-heading{max-width:760px;margin-bottom:42px}
+.sport-focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sport-focus-card{background:#fff;border:1px solid #dce2e6;padding:30px;min-height:210px;position:relative}
+.sport-focus-card .index{font:700 10px Inter,sans-serif;letter-spacing:1.5px;color:var(--orange)}
+.sport-focus-card h3{font-size:23px;color:var(--navy);margin:24px 0 12px}
+.sport-focus-card p{font-size:13px;color:#65737f;margin:0;max-width:340px}
+.positioning-band{background:var(--navy);color:#fff;padding:88px 0;border-top:4px solid var(--orange)}
+.positioning-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.positioning-inner h2{font-size:clamp(38px,4vw,58px);letter-spacing:-2px}
+.positioning-inner p{color:#b6c7d0;max-width:600px;margin:0}
+.market-list span{border-color:rgba(255,255,255,.25)}
+.approach-line p{color:#65737f;font-size:13px}
+.footer-brand img{width:auto;height:100px;max-width:170px;object-fit:contain;filter:none!important;background:#fff;padding:5px}
+@media(max-width:1000px){.brand img{height:64px}.sport-focus-grid{grid-template-columns:repeat(2,1fr)}.positioning-inner{grid-template-columns:1fr;gap:25px}}
+@media(max-width:720px){.brand{min-width:130px}.brand img{height:56px;max-width:135px}.sport-focus-grid{grid-template-columns:1fr}.sport-focus-card{min-height:185px}.positioning-band{padding:65px 0}.cap-card.abstract-card{min-height:230px}.footer-brand img{height:86px}}
+
+/* Store visibility on the main site */
+.desktop-nav a.nav-store{background:var(--orange);color:#fff;padding:11px 17px;border-radius:2px;line-height:1;box-shadow:0 5px 16px rgba(243,107,50,.18)}
+.desktop-nav a.nav-store:after{display:none}
+.desktop-nav a.nav-store:hover{background:#df5622;transform:translateY(-1px)}
+.desktop-nav a.nav-store span{margin-left:7px}
+.home-store-feature{background:linear-gradient(115deg,#071b2a,#0b2638 65%,#123b52);color:#fff;padding:76px 0;border-top:4px solid var(--orange)}
+.home-store-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.home-store-inner h2{font-size:clamp(34px,4.2vw,55px);letter-spacing:-2px;line-height:1.05}
+.home-store-inner h2 em{color:var(--orange);font-style:normal}
+.home-store-inner p{color:#b6c7d0;max-width:590px;font-size:14px;line-height:1.8;margin:20px 0 0}
+.home-store-inner .eyebrow{color:#f3bd75}
+@media(max-width:720px){.desktop-nav a.nav-store{padding:13px 0;background:transparent;color:var(--orange);box-shadow:none;border-radius:0}.home-store-feature{padding:58px 0}.home-store-inner{align-items:flex-start;flex-direction:column;gap:25px}}
+
+</style>
+
+<style>
+/* GSI V5 — media-led editorial layer. Base PAS/GSI stylesheet is intentionally untouched. */
+.brand img{max-width:190px;height:70px;object-fit:contain}
+.hero-slide{background-position:center 46%;background-size:cover}
+.experience-strip{background:#edf1f2}
+.experience-strip-inner{display:grid;grid-template-columns:.55fr 1.45fr;align-items:center;gap:50px;padding-top:28px;padding-bottom:28px}
+.experience-years{display:flex;align-items:baseline;gap:15px;border-right:1px solid #d5dde1}
+.experience-years strong{font:800 clamp(54px,6vw,78px)/.9 Manrope;color:var(--navy);letter-spacing:-4px}
+.experience-years strong span{color:var(--orange)}
+.experience-years small{font-size:9px;line-height:1.4;letter-spacing:1.4px;color:#667680;max-width:110px;font-weight:800}
+.experience-copy .eyebrow{margin-bottom:7px}.experience-copy p{margin:0;color:#53636d;font-size:15px;max-width:800px}
+.visual-cap-grid .cap-card{min-height:360px}.visual-cap-grid .cap-card img{filter:saturate(.78) contrast(1.05);opacity:.67}.visual-cap-grid .cap-card:after{inset:25% 0 0;background:linear-gradient(transparent,rgba(3,14,22,.96))}.visual-cap-grid .cap-card>div:last-child{padding:25px}.visual-cap-grid .cap-card .cap-number{top:21px;left:22px;color:#fff;background:rgba(7,27,42,.42);padding:8px 10px;backdrop-filter:blur(8px);font-size:9px}.visual-cap-grid .cap-card h3{font-size:23px}.visual-cap-grid .cap-card p{max-width:250px;line-height:1.65}
+.golf-film-section{background:#f3f5f5;padding:100px 0 112px;overflow:hidden}.golf-film-heading{display:flex;justify-content:space-between;align-items:end;gap:55px;margin-bottom:38px}.golf-film-heading h2{font-size:clamp(38px,4vw,58px);letter-spacing:-2px}.golf-film-heading>p{max-width:380px;color:#63717b;margin:0 0 7px}.golf-film-layout{display:grid;grid-template-columns:1.5fr .7fr;gap:18px;align-items:stretch}.golf-film-frame{position:relative;min-height:480px;background:#071b2a;overflow:hidden;isolation:isolate}.golf-film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.film-topline,.film-caption{position:absolute;left:0;right:0;z-index:2;display:flex;justify-content:space-between;padding:17px 20px;color:#fff;font-size:9px;letter-spacing:1.6px;font-weight:800;pointer-events:none;text-shadow:0 1px 6px rgba(0,0,0,.5)}.film-topline{top:0;background:linear-gradient(rgba(0,0,0,.45),transparent)}.film-caption{bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.experience-reveal{background:var(--navy);color:#fff;padding:45px 38px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s ease}.experience-reveal:after{content:'GSI';position:absolute;right:-15px;bottom:-40px;font:800 150px/1 Manrope;color:rgba(255,255,255,.035);letter-spacing:-12px}.experience-reveal.is-visible{opacity:1;transform:translateY(0)}.reveal-index{font-size:9px;letter-spacing:2px;color:#a9bac5;margin-bottom:30px}.experience-reveal>strong{font:800 clamp(68px,7vw,92px)/.9 Manrope;letter-spacing:-5px;color:#fff}.experience-reveal>strong span{color:var(--orange)}.experience-reveal h3{font-size:23px;margin:17px 0 13px;max-width:260px}.experience-reveal p{color:#b6c7d0;font-size:12px;line-height:1.8;margin:0 0 25px;position:relative;z-index:1}.experience-reveal .text-link{color:#fff;align-self:flex-start;position:relative;z-index:1}
+.solution-editorial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:64px}.solution-editorial-grid article{position:relative;background:#fff;border:1px solid #dce2e6;min-width:0}.solution-editorial-grid article img{width:100%;height:225px;display:block;object-fit:cover}.solution-editorial-grid article>div{padding:25px 26px 29px}.solution-editorial-grid article span{font-size:9px;letter-spacing:1.6px;color:var(--orange);font-weight:800}.solution-editorial-grid h3{font-size:22px;color:var(--navy);margin:12px 0 9px}.solution-editorial-grid p{font-size:12px;line-height:1.7;color:#65737f;margin:0}
+.media-note{background:#f3f5f5;color:#81909a;font-size:10px;padding:13px 0;border-top:1px solid #e2e7e9}
+[data-reveal]{will-change:transform,opacity}
+@media(max-width:1000px){.golf-film-layout{grid-template-columns:1fr}.golf-film-frame{min-height:430px}.experience-reveal{min-height:300px}.experience-strip-inner{grid-template-columns:.65fr 1.35fr;gap:25px}}
+@media(max-width:720px){.brand img{height:56px;max-width:135px}.experience-strip-inner{grid-template-columns:1fr;gap:18px;padding-top:25px;padding-bottom:25px}.experience-years{border-right:0;border-bottom:1px solid #d5dde1;padding-bottom:17px}.experience-years strong{font-size:62px}.experience-years small{max-width:none}.experience-copy p{font-size:13px}.visual-cap-grid .cap-card{min-height:300px}.golf-film-section{padding:72px 0}.golf-film-heading{display:block}.golf-film-heading>p{margin-top:20px}.golf-film-frame{min-height:260px}.experience-reveal{padding:34px 28px;min-height:310px}.solution-editorial-grid{grid-template-columns:1fr;margin-top:38px}.solution-editorial-grid article img{height:220px}.film-topline,.film-caption{font-size:7px;padding:12px}.media-note{font-size:9px;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){.experience-reveal{opacity:1;transform:none;transition:none}}
+</style>
+
+
+
+
+<style>
+/* V8 motion direction: editorial reveals, one-image sticky storytelling, and a cinematic event close. */
+:root{--motion-ease:cubic-bezier(.22,.7,.18,1)}
+html{scroll-behavior:smooth}
+.hero-slide.active{transform:translate3d(0,var(--v9-hero-y,0px),0) scale(1.025)!important}
+.event-close-image{transform:translate3d(0,var(--v9-event-y,0px),0) scale(1.06)}
+.event-close.is-in .event-close-image{transform:translate3d(0,var(--v9-event-y,0px),0) scale(1)}
+.hero-content .eyebrow,.hero-content h1,.hero-content>p,.hero-actions{animation:heroRise .9s var(--motion-ease) both}
+.hero-content h1{animation-delay:.12s}.hero-content>p{animation-delay:.22s}.hero-actions{animation-delay:.3s}
+@keyframes heroRise{from{opacity:0;transform:translateY(26px);clip-path:inset(0 0 18% 0)}to{opacity:1;transform:translateY(0);clip-path:inset(0 0 0 0)}}
+.motion-marquee{background:var(--navy);color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.motion-marquee-track{display:flex;width:max-content;align-items:center;gap:30px;padding:17px 0;animation:marqueeRun 32s linear infinite}
+.motion-marquee span{font:800 10px/1 Manrope, sans-serif;letter-spacing:2.4px;white-space:nowrap}.motion-marquee b{color:var(--orange);font-size:14px}
+@keyframes marqueeRun{to{transform:translateX(-50%)}}
+.motion-story{background:#f2f4f4;padding:112px 0 120px;overflow:clip}
+.motion-story-head{display:flex;justify-content:space-between;align-items:end;gap:45px;margin-bottom:55px}
+.motion-story-head h2{font-size:clamp(38px,4vw,58px);letter-spacing:-2px;line-height:1.02;margin:14px 0 0;color:var(--navy)}
+.motion-story-head>p{max-width:370px;color:#63717b;margin:0 0 5px;font-size:14px;line-height:1.8}
+.motion-story-grid{display:grid;grid-template-columns:minmax(0, .9fr) minmax(400px,1.1fr);gap:9%;align-items:start}
+.motion-steps{position:relative;padding:0 0 0 0}
+.motion-step{min-height:285px;padding:30px 0 38px;border-top:1px solid #cfd8dc;opacity:.48;transform:translateX(-8px);transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease)}
+.motion-step:last-child{border-bottom:1px solid #cfd8dc}
+.motion-step.is-active{opacity:1;transform:translateX(0)}
+.motion-step-top{display:flex;justify-content:space-between;align-items:center;color:#82909a;font-size:9px;letter-spacing:1.8px;font-weight:800}
+.motion-step-top i{font-style:normal;color:var(--orange)}
+.motion-step h3{font:800 clamp(28px,3vw,42px)/1.05 Manrope,sans-serif;letter-spacing:-1.4px;color:var(--navy);margin:35px 0 15px}
+.motion-step p{max-width:400px;color:#63717b;font-size:13px;line-height:1.85;margin:0}
+.motion-visual-column{position:sticky;top:112px;align-self:start;min-width:0}
+.motion-visual-sticky{position:relative;top:auto}
+.motion-visual-frame{height:min(66vh,650px);min-height:440px;position:relative;overflow:hidden;background:#0b2638;isolation:isolate}
+.motion-visual-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;transform:scale(1.025);transition:opacity .38s ease,transform 1.2s var(--motion-ease);will-change:opacity,transform}
+.motion-visual-frame.is-changing img{opacity:.12;transform:scale(1.075)}
+.motion-visual-frame:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(5,20,30,.68));pointer-events:none}
+.motion-visual-meta{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;display:flex;align-items:end;justify-content:space-between;gap:20px;color:#fff}
+.motion-visual-meta strong{font:800 25px/1.05 Manrope,sans-serif;letter-spacing:-.6px}.motion-visual-meta span{font-size:9px;letter-spacing:1.5px;font-weight:800}
+.motion-visual-top{position:absolute;z-index:2;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;color:#fff;font-size:8px;letter-spacing:1.6px;font-weight:800;text-shadow:0 1px 8px #0008}
+.motion-visual-progress{display:flex;gap:5px;margin-top:14px}.motion-visual-progress i{height:2px;background:#d1d9dd;flex:1;transition:background .3s}.motion-visual-progress i.is-active{background:var(--orange)}
+.motion-count{display:flex;justify-content:space-between;margin-top:11px;color:#71818b;font-size:9px;font-weight:800;letter-spacing:1.3px}
+.reveal-up{opacity:0;transform:translateY(34px);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease)}
+.reveal-up.is-in{opacity:1;transform:translateY(0)}
+.visual-cap-grid .cap-card{overflow:hidden;transform:translateY(0);transition:transform .5s var(--motion-ease),border-color .5s}
+.visual-cap-grid .cap-card img{transition:transform 1.1s var(--motion-ease),filter .7s,opacity .7s}
+.visual-cap-grid .cap-card:hover{transform:translateY(-7px)}
+.visual-cap-grid .cap-card:hover img{transform:scale(1.07);filter:saturate(1) contrast(1.06);opacity:.82}
+.solution-editorial-grid article{overflow:hidden;transition:transform .5s var(--motion-ease),box-shadow .5s var(--motion-ease)}
+.solution-editorial-grid article:hover{transform:translateY(-7px);box-shadow:0 18px 45px rgba(8,31,46,.12)}
+.solution-editorial-grid article img{transition:transform 1s var(--motion-ease)}
+.solution-editorial-grid article:hover img{transform:scale(1.055)}
+.event-close{position:relative;min-height:580px;overflow:hidden;background:var(--navy);color:#fff;isolation:isolate}
+.event-close-image{position:absolute;inset:0;z-index:-2;background-image:url('https://images.unsplash.com/photo-1774050021664-7470cd77c652?auto=format&fit=crop&fm=jpg&q=85&w=2400');background-size:cover;background-position:center 54%;transform:scale(1.04);transition:transform 1.5s var(--motion-ease)}
+.event-close.is-in .event-close-image{transform:scale(1)}
+.event-close:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,21,32,.91) 0%,rgba(5,21,32,.62) 48%,rgba(5,21,32,.12) 100%),linear-gradient(0deg,rgba(5,21,32,.35),transparent 55%)}
+.event-close-inner{min-height:580px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:80px;padding-bottom:80px}
+.event-close .eyebrow{color:#f6a07e}.event-close h2{font:800 clamp(42px,5.6vw,76px)/.98 Manrope,sans-serif;letter-spacing:-3px;max-width:760px;margin:22px 0 18px;color:#fff}
+.event-close p{color:#d2dce1;max-width:490px;font-size:14px;line-height:1.8;margin:0 0 30px}
+.event-close .event-link{display:inline-flex;align-items:center;gap:18px;padding:14px 18px;border:1px solid rgba(255,255,255,.5);color:#fff;font-size:10px;font-weight:800;letter-spacing:1.4px;text-decoration:none;transition:background .3s,border-color .3s}
+.event-close .event-link:hover{background:var(--orange);border-color:var(--orange)}
+@media(max-width:900px){.motion-story-grid{grid-template-columns:1fr 1fr;gap:5%}.motion-step{min-height:250px}.motion-visual-frame{min-height:400px;height:58vh}}
+@media(max-width:700px){.motion-story{padding:72px 0 80px}.motion-story-head{display:block;margin-bottom:32px}.motion-story-head>p{margin-top:18px}.motion-story-grid{grid-template-columns:1fr;gap:20px}.motion-visual-column{grid-row:1}.motion-visual-sticky{position:relative;top:auto}.motion-visual-frame{height:420px;min-height:0}.motion-step{min-height:0;padding:24px 0 28px}.motion-step h3{margin:24px 0 11px}.event-close,.event-close-inner{min-height:520px}.event-close-inner{padding-top:70px;padding-bottom:70px}.event-close h2{letter-spacing:-2px}.motion-marquee-track{padding:14px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-marquee-track{animation:none}.hero-content .eyebrow,.hero-content h1,.hero-content>p,.hero-actions{animation:none}.reveal-up{opacity:1;transform:none;transition:none}.motion-step{opacity:1;transform:none}.motion-visual-frame img,.event-close-image{transition:none}}
+</style>
+
+
+<style>
+/* V8 motion direction: editorial reveals, one-image sticky storytelling, and a cinematic event close. */
+:root{--motion-ease:cubic-bezier(.22,.7,.18,1)}
+html{scroll-behavior:smooth}
+.hero-content .eyebrow,.hero-content h1,.hero-content>p,.hero-actions{animation:heroRise .9s var(--motion-ease) both}
+.hero-content h1{animation-delay:.12s}.hero-content>p{animation-delay:.22s}.hero-actions{animation-delay:.3s}
+@keyframes heroRise{from{opacity:0;transform:translateY(26px);clip-path:inset(0 0 18% 0)}to{opacity:1;transform:translateY(0);clip-path:inset(0 0 0 0)}}
+.motion-marquee{background:var(--navy);color:#fff;overflow:hidden;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.motion-marquee-track{display:flex;width:max-content;align-items:center;gap:30px;padding:17px 0;animation:marqueeRun 32s linear infinite}
+.motion-marquee span{font:800 10px/1 Manrope, sans-serif;letter-spacing:2.4px;white-space:nowrap}.motion-marquee b{color:var(--orange);font-size:14px}
+@keyframes marqueeRun{to{transform:translateX(-50%)}}
+.motion-story{background:#f2f4f4;padding:112px 0 120px;overflow:clip}
+.motion-story-head{display:flex;justify-content:space-between;align-items:end;gap:45px;margin-bottom:55px}
+.motion-story-head h2{font-size:clamp(38px,4vw,58px);letter-spacing:-2px;line-height:1.02;margin:14px 0 0;color:var(--navy)}
+.motion-story-head>p{max-width:370px;color:#63717b;margin:0 0 5px;font-size:14px;line-height:1.8}
+.motion-story-grid{display:grid;grid-template-columns:minmax(0, .9fr) minmax(400px,1.1fr);gap:9%;align-items:start}
+.motion-steps{position:relative;padding:0 0 0 0}
+.motion-step{min-height:285px;padding:30px 0 38px;border-top:1px solid #cfd8dc;opacity:.48;transform:translateX(-8px);transition:opacity .55s var(--motion-ease),transform .55s var(--motion-ease)}
+.motion-step:last-child{border-bottom:1px solid #cfd8dc}
+.motion-step.is-active{opacity:1;transform:translateX(0)}
+.motion-step-top{display:flex;justify-content:space-between;align-items:center;color:#82909a;font-size:9px;letter-spacing:1.8px;font-weight:800}
+.motion-step-top i{font-style:normal;color:var(--orange)}
+.motion-step h3{font:800 clamp(28px,3vw,42px)/1.05 Manrope,sans-serif;letter-spacing:-1.4px;color:var(--navy);margin:35px 0 15px}
+.motion-step p{max-width:400px;color:#63717b;font-size:13px;line-height:1.85;margin:0}
+.motion-visual-column{position:relative;min-width:0}
+.motion-visual-sticky{position:sticky;top:112px}
+.motion-visual-frame{height:min(66vh,650px);min-height:440px;position:relative;overflow:hidden;background:#0b2638;isolation:isolate}
+.motion-visual-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;transform:scale(1.025);transition:opacity .38s ease,transform 1.2s var(--motion-ease);will-change:opacity,transform}
+.motion-visual-frame.is-changing img{opacity:.12;transform:scale(1.075)}
+.motion-visual-frame:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(5,20,30,.68));pointer-events:none}
+.motion-visual-meta{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;display:flex;align-items:end;justify-content:space-between;gap:20px;color:#fff}
+.motion-visual-meta strong{font:800 25px/1.05 Manrope,sans-serif;letter-spacing:-.6px}.motion-visual-meta span{font-size:9px;letter-spacing:1.5px;font-weight:800}
+.motion-visual-top{position:absolute;z-index:2;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;color:#fff;font-size:8px;letter-spacing:1.6px;font-weight:800;text-shadow:0 1px 8px #0008}
+.motion-visual-progress{display:flex;gap:5px;margin-top:14px}.motion-visual-progress i{height:2px;background:#d1d9dd;flex:1;transition:background .3s}.motion-visual-progress i.is-active{background:var(--orange)}
+.motion-count{display:flex;justify-content:space-between;margin-top:11px;color:#71818b;font-size:9px;font-weight:800;letter-spacing:1.3px}
+.reveal-up{opacity:0;transform:translateY(34px);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease)}
+.reveal-up.is-in{opacity:1;transform:translateY(0)}
+.visual-cap-grid .cap-card{overflow:hidden;transform:translateY(0);transition:transform .5s var(--motion-ease),border-color .5s}
+.visual-cap-grid .cap-card img{transition:transform 1.1s var(--motion-ease),filter .7s,opacity .7s}
+.visual-cap-grid .cap-card:hover{transform:translateY(-7px)}
+.visual-cap-grid .cap-card:hover img{transform:scale(1.07);filter:saturate(1) contrast(1.06);opacity:.82}
+.solution-editorial-grid article{overflow:hidden;transition:transform .5s var(--motion-ease),box-shadow .5s var(--motion-ease)}
+.solution-editorial-grid article:hover{transform:translateY(-7px);box-shadow:0 18px 45px rgba(8,31,46,.12)}
+.solution-editorial-grid article img{transition:transform 1s var(--motion-ease)}
+.solution-editorial-grid article:hover img{transform:scale(1.055)}
+.event-close{position:relative;min-height:580px;overflow:hidden;background:var(--navy);color:#fff;isolation:isolate}
+.event-close-image{position:absolute;inset:0;z-index:-2;background-image:url('https://images.unsplash.com/photo-1774050021664-7470cd77c652?auto=format&fit=crop&fm=jpg&q=85&w=2400');background-size:cover;background-position:center 54%;transform:scale(1.04);transition:transform 1.5s var(--motion-ease)}
+.event-close.is-in .event-close-image{transform:scale(1)}
+.event-close:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,21,32,.91) 0%,rgba(5,21,32,.62) 48%,rgba(5,21,32,.12) 100%),linear-gradient(0deg,rgba(5,21,32,.35),transparent 55%)}
+.event-close-inner{min-height:580px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:80px;padding-bottom:80px}
+.event-close .eyebrow{color:#f6a07e}.event-close h2{font:800 clamp(42px,5.6vw,76px)/.98 Manrope,sans-serif;letter-spacing:-3px;max-width:760px;margin:22px 0 18px;color:#fff}
+.event-close p{color:#d2dce1;max-width:490px;font-size:14px;line-height:1.8;margin:0 0 30px}
+.event-close .event-link{display:inline-flex;align-items:center;gap:18px;padding:14px 18px;border:1px solid rgba(255,255,255,.5);color:#fff;font-size:10px;font-weight:800;letter-spacing:1.4px;text-decoration:none;transition:background .3s,border-color .3s}
+.event-close .event-link:hover{background:var(--orange);border-color:var(--orange)}
+@media(max-width:900px){.motion-story-grid{grid-template-columns:1fr 1fr;gap:5%}.motion-step{min-height:250px}.motion-visual-frame{min-height:400px;height:58vh}}
+@media(max-width:700px){.motion-story{padding:72px 0 80px}.motion-story-head{display:block;margin-bottom:32px}.motion-story-head>p{margin-top:18px}.motion-story-grid{grid-template-columns:1fr;gap:20px}.motion-visual-column{grid-row:1}.motion-visual-sticky{position:relative;top:auto}.motion-visual-frame{height:420px;min-height:0}.motion-step{min-height:0;padding:24px 0 28px}.motion-step h3{margin:24px 0 11px}.event-close,.event-close-inner{min-height:520px}.event-close-inner{padding-top:70px;padding-bottom:70px}.event-close h2{letter-spacing:-2px}.motion-marquee-track{padding:14px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.motion-marquee-track{animation:none}.hero-content .eyebrow,.hero-content h1,.hero-content>p,.hero-actions{animation:none}.reveal-up{opacity:1;transform:none;transition:none}.motion-step{opacity:1;transform:none}.motion-visual-frame img,.event-close-image{transition:none}}
+</style>
+
+
+<style id="gsi-v9-extra-motion">
+/* V9: additional editorial transitions layered over the approved V8 design. */
+:root{--v9-ease:cubic-bezier(.2,.72,.18,1)}
+.gsi-scroll-progress{position:fixed;z-index:1001;top:0;left:0;width:100%;height:2px;background:rgba(243,107,50,.14);pointer-events:none}
+.gsi-scroll-progress span{display:block;width:100%;height:100%;background:var(--orange);transform:scaleX(0);transform-origin:left center;will-change:transform}
+html.gsi-motion-ready .visual-cap-grid .cap-card{opacity:0;transform:translateY(28px);transition:opacity .8s var(--v9-ease),transform .8s var(--v9-ease),border-color .5s}
+html.gsi-motion-ready .visual-cap-grid .cap-card.is-revealed{opacity:1;transform:translateY(0)}
+html.gsi-motion-ready .visual-cap-grid .cap-card img{clip-path:inset(0 0 100% 0);transition:clip-path 1s var(--v9-ease),transform 1.2s var(--v9-ease),filter .7s,opacity .7s}
+html.gsi-motion-ready .visual-cap-grid .cap-card.is-revealed img{clip-path:inset(0 0 0 0)}
+.visual-cap-grid .cap-card:nth-child(2){transition-delay:.1s}.visual-cap-grid .cap-card:nth-child(3){transition-delay:.2s}.visual-cap-grid .cap-card:nth-child(4){transition-delay:.3s}
+html.gsi-motion-ready .gsi-reveal{opacity:0;transform:translateY(24px);clip-path:inset(0 0 12% 0);transition:opacity .85s var(--v9-ease),transform .85s var(--v9-ease),clip-path .85s var(--v9-ease)}
+html.gsi-motion-ready .gsi-reveal.gsi-in{opacity:1;transform:translateY(0);clip-path:inset(0 0 0 0)}
+.experience-years strong{display:inline-flex;align-items:baseline;gap:0}
+.experience-years strong .gsi-count{color:var(--navy)}
+.approach-line{position:relative;overflow:hidden}
+.approach-line:before{content:"";position:absolute;top:-1px;left:0;width:100%;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left center;transition:transform 1.4s var(--v9-ease)}
+.approach-line.gsi-line-in:before{transform:scaleX(1)}
+html.gsi-motion-ready .approach-line>div{opacity:0;transform:translateY(18px);transition:opacity .7s var(--v9-ease),transform .7s var(--v9-ease)}
+html.gsi-motion-ready .approach-line.gsi-line-in>div{opacity:1;transform:translateY(0)}
+.approach-line.gsi-line-in>div:nth-child(2){transition-delay:.12s}.approach-line.gsi-line-in>div:nth-child(3){transition-delay:.24s}.approach-line.gsi-line-in>div:nth-child(4){transition-delay:.36s}
+.event-close-image{will-change:transform}
+@media(max-width:720px){.gsi-scroll-progress{height:2px}.approach-line:before{display:none}html.gsi-motion-ready .visual-cap-grid .cap-card{transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){.gsi-scroll-progress{display:none}html.gsi-motion-ready .visual-cap-grid .cap-card,html.gsi-motion-ready .visual-cap-grid .cap-card img,html.gsi-motion-ready .gsi-reveal,html.gsi-motion-ready .approach-line>div{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}.approach-line:before{display:none}}
+</style>
+
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="utility"><div class="wrap utility-inner"><span>A JAGWANI GROUP COMPANY</span><span>SPORTS EQUIPMENT · SOLUTIONS · INDIA &amp; OMAN</span></div></div>
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Global Sports International home"><img loading="eager" decoding="async" src="gsi-logo.jpg" alt="Global Sports International — Play Grow Inspire"></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#sports">Sports</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a><a class="nav-store" href="store.html">Store <span>↗</span></a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-media"><div class="hero-slide active" style="background-image:url('https://dragonflygolf.guidedknowledge.com/fileadmin/_processed_/a/2/csm_Dragonfly-Golf-on-the-course3_607f07fcef.jpg')"></div></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow light">GLOBAL SPORTS INTERNATIONAL</div>
+    <h1>Play with purpose.<br><em>Move sport forward.</em></h1>
+    <p>Sports equipment, sporting solutions and specialist applications for India and Oman.</p>
+    <div class="hero-actions"><a class="btn orange" href="store.html">Visit Store <span>↗</span></a><a class="btn ghost" href="#sports">Explore Sports <span>→</span></a><a class="btn ghost" href="#experience">Our Experience <span>↗</span></a></div>
+  </div>
+  <div class="hero-meta wrap"><span>01 / GSI</span><span class="hero-line"></span><span>PLAY · GROW · INSPIRE</span></div>
+</section>
+<div class="motion-marquee" aria-label="Global Sports International focus areas"><div class="motion-marquee-track" aria-hidden="true"><span>GOLF</span><b>✳</b><span>ATHLETICS</span><b>✳</b><span>ORGANISED SPORT</span><b>✳</b><span>SPORTING EVENTS</span><b>✳</b><span>BRAND EXPERIENCES</span><b>✳</b><span>POSITIONING & TRACKING</span><b>✳</b><span>GOLF</span><b>✳</b><span>ATHLETICS</span><b>✳</b><span>ORGANISED SPORT</span><b>✳</b><span>SPORTING EVENTS</span><b>✳</b><span>BRAND EXPERIENCES</span><b>✳</b><span>POSITIONING & TRACKING</span><b>✳</b></div></div>
+
+<section id="about" class="about section">
+  <div class="wrap split about-split">
+    <div class="section-heading"><div class="eyebrow">01 / WHO WE ARE</div><h2>A new sporting<br><em>possibility.</em></h2><div class="heading-rule"></div></div>
+    <div class="about-copy"><p class="large">Global Sports International is a new sports-focused venture from the Jagwani Group, built around the equipment and solutions that help sport happen.</p><p>With India and Oman as its focus markets, GSI brings a forward-looking approach to sports equipment, organised sport and specialist athletic applications. Its product portfolio, supplier relationships and capabilities are being developed around the requirements of players, venues, institutions and sporting organisations.</p><a class="text-link" href="#experience">Discover the experience <span>→</span></a></div>
+  </div>
+</section>
+
+<section class="numbers experience-strip" id="experience">
+  <div class="wrap experience-strip-inner">
+    <div class="experience-years"><strong>25<span>+</span></strong><small>YEARS OF SPORTING EXPERIENCE</small></div>
+    <div class="experience-copy"><span class="eyebrow">EXPERIENCE THAT MOVES SPORT</span><p>Experience spanning sporting event arrangements, brand launches, representing global sports brands and providing solutions for sporting requirements.</p></div>
+  </div>
+</section>
+
+<section id="sports" class="capabilities section dark-section">
+  <div class="wrap">
+    <div class="section-heading wide"><div class="eyebrow gold">02 / SPORTS &amp; EQUIPMENT</div><h2>Across the world<br><em>of sport.</em></h2><p>From golf and organised sports to athletic applications and performance tracking, GSI is building a portfolio around the many ways people play, train and compete.</p></div>
+    <div class="cap-grid visual-cap-grid">
+      <article class="cap-card image-card"><img loading="lazy" src="https://dragonflygolf.guidedknowledge.com/fileadmin/_processed_/a/2/csm_Dragonfly-Golf-on-the-course3_607f07fcef.jpg" alt="Golfer practising on a course"><span class="cap-number">01 / GOLF</span><div><h3>Golf</h3><p>Equipment and related requirements for golf facilities, players and organisations.</p></div></article>
+      <article class="cap-card image-card"><img loading="lazy" src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Athlete running on a track"><span class="cap-number">02 / ATHLETICS</span><div><h3>Athletics</h3><p>Equipment and applications supporting track, field and athletic activities.</p></div></article>
+      <article class="cap-card image-card"><img loading="lazy" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Team sport in a stadium"><span class="cap-number">03 / ORGANISED SPORT</span><div><h3>Team &amp; Organised Sports</h3><p>Sporting equipment requirements for clubs, schools, institutions and organisations.</p></div></article>
+      <article class="cap-card image-card"><img loading="lazy" src="https://media.assettype.com/medbound/2026-07-17/hf8r0njm/FIFA2026.png?auto=format%2Ccompress&amp;fit=max&amp;w=1200" alt="Athlete wearing a performance tracking vest"><span class="cap-number">04 / GNSS</span><div><h3>Positioning &amp; Tracking</h3><p>GNSS positioning, athlete tracking and related applications for sport and athletic activity.</p></div></article>
+    </div>
+    <p class="gsi-note">The product range and specific supply capabilities are under development. Enquiries can help shape the requirements GSI prioritises.</p>
+  </div>
+</section>
+
+<section class="home-store-feature">
+  <div class="wrap home-store-inner">
+    <div><div class="eyebrow gold">THE GSI STORE</div><h2>Find the right equipment<br><em>for the way you play.</em></h2><p>Our online product store is being prepared. The catalogue will be added here as soon as the product range is finalised.</p></div>
+    <a class="btn orange" href="store.html">Explore the Store <span>↗</span></a>
+  </div>
+</section>
+
+<section id="solutions" class="motion-story">
+  <div class="wrap">
+    <div class="motion-story-head reveal-up"><div><div class="eyebrow">03 / WHAT WE AIM TO SUPPORT</div><h2>More than equipment.<br><em>A complete sporting picture.</em></h2></div><p>Sport is built from many moving parts. Explore the areas where GSI aims to connect equipment, experiences and practical requirements.</p></div>
+    <div class="motion-story-grid">
+      <div class="motion-steps">
+        <article class="motion-step is-active" data-step="0" data-image="https://dragonflygolf.guidedknowledge.com/fileadmin/_processed_/a/2/csm_Dragonfly-Golf-on-the-course3_607f07fcef.jpg" data-title="The game, refined." data-label="01 / GOLF"><div class="motion-step-top"><span><i>01</i> &nbsp; THE GAME</span><span>GOLF</span></div><h3>Equipment for the game.</h3><p>Golf equipment and related requirements for players, facilities and organisations — with attention to the details that shape the playing experience.</p></article>
+        <article class="motion-step" data-step="1" data-image="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85" data-title="Sport brings people together." data-label="02 / EVENTS"><div class="motion-step-top"><span><i>02</i> &nbsp; THE EXPERIENCE</span><span>EVENTS</span></div><h3>Experiences beyond the field.</h3><p>Event arrangements and brand launches that bring sporting communities, audiences and partners together around the game.</p></article>
+        <article class="motion-step" data-step="2" data-image="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=1800&q=85" data-title="Performance, understood." data-label="03 / ATHLETIC APPLICATIONS"><div class="motion-step-top"><span><i>03</i> &nbsp; THE APPLICATION</span><span>PERFORMANCE</span></div><h3>Solutions shaped by use.</h3><p>From athletic applications to positioning and tracking technologies, the focus is on understanding the requirement before identifying the right response.</p></article>
+      </div>
+      <div class="motion-visual-column">
+        <div class="motion-visual-sticky">
+          <div class="motion-visual-frame"><img id="motion-story-image" src="https://dragonflygolf.guidedknowledge.com/fileadmin/_processed_/a/2/csm_Dragonfly-Golf-on-the-course3_607f07fcef.jpg" alt="Golfer on a course" loading="lazy"><div class="motion-visual-top"><span>GLOBAL SPORTS INTERNATIONAL</span><span class="motion-visual-index">01 / 03</span></div><div class="motion-visual-meta"><strong class="motion-visual-title">The game, refined.</strong><span class="motion-visual-label">01 / GOLF</span></div></div>
+          <div class="motion-visual-progress"><i class="is-active"></i><i></i><i></i></div><div class="motion-count"><span>SCROLL TO EXPLORE</span><span>GSI / 2026</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="markets" class="reach-section">
+  <div class="wrap positioning-inner">
+    <div><div class="eyebrow gold">05 / OUR MARKETS</div><h2>Connecting sporting<br><em style="color:var(--orange)">needs across markets.</em></h2></div>
+    <div><p>Global Sports International is focused on serving the national market in India and opportunities in Oman. The business will continue to build its product range, supplier relationships and delivery capabilities around these markets.</p><div class="market-list" style="margin-top:28px"><span>India</span><span>Oman</span></div></div>
+  </div>
+</section>
+
+<section id="approach" class="approach section"><div class="wrap"><div class="section-heading centered"><div class="eyebrow">07 / OUR APPROACH</div><h2>Understand the need.<br><em>Build the right response.</em></h2><p>As GSI develops, the focus is on a clear, requirement-led approach to sporting equipment and solutions.</p></div><div class="approach-line"><div><span>01</span><h3>Understand</h3><p>Listen to the sporting requirement, user and application.</p></div><div><span>02</span><h3>Identify</h3><p>Explore the equipment and solution options suited to the need.</p></div><div><span>03</span><h3>Coordinate</h3><p>Develop the right sourcing and supply route.</p></div><div><span>04</span><h3>Build Forward</h3><p>Grow capabilities through market needs and experience.</p></div></div></div></section>
+
+<section class="event-close reveal-up" aria-label="Sporting events"><div class="event-close-image" role="img" aria-label="Athletes and spectators gathered at a sporting event finish line"></div><div class="wrap event-close-inner"><div class="eyebrow">07 / SPORTING EVENTS &amp; EXPERIENCES</div><h2>Every event has a moment that brings it all together.</h2><p>From event arrangements to brand launches, GSI is interested in supporting the sporting requirements that make those moments possible.</p><a class="event-link" href="#contact">DISCUSS AN EVENT REQUIREMENT <span>↗</span></a></div></section>
+
+
+
+<section id="contact" class="contact"><div class="wrap contact-inner"><div><div class="eyebrow">08 / CONNECT WITH GSI</div><h2>Have a sporting<br><em>requirement?</em></h2></div><div><p>Whether it is golf, athletics, organised sport or a specialist sporting application, GSI is interested in understanding the requirement.</p><p><strong>Official contact details will be added once confirmed.</strong></p></div></div></section>
+</main>
+
+<footer>
+  <div class="wrap footer-top"><div class="footer-brand"><div class="footer-logo-box"><img loading="eager" decoding="async" src="gsi-logo.jpg" alt="Global Sports International"></div><p>A Jagwani Group company<br>Play · Grow · Inspire</p></div><div><h4>EXPLORE</h4><a href="#about">About GSI</a><a href="#sports">Sports &amp; Equipment</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a><a href="store.html">Store</a></div><div><h4>AREAS OF FOCUS</h4><a href="#sports">Golf</a><a href="#sports">Athletics</a><a href="#sports">Organised Sport</a><a href="#sports">Positioning &amp; Tracking</a></div><div><h4>MARKETS</h4><p>India<br>Oman</p><p>Contact information to be confirmed.</p></div></div>
+  <div class="wrap footer-bottom"><span>© Jagwani Group · Global Sports International</span><span>Play. Grow. Inspire.</span></div>
+</footer>
+<div class="media-note"><div class="wrap">Editorial photography is used for illustrative presentation only. Confirm usage rights and replace with GSI-owned or approved brand assets before launch.</div></div>
+<script>
+(()=>{
+ const menu=document.querySelector('.menu-toggle');
+ if(menu) menu.addEventListener('click',()=>document.querySelector('.desktop-nav').classList.toggle('open'));
+ document.querySelectorAll('.desktop-nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.desktop-nav').classList.remove('open')));
+})();
+</script>
+
+
+
+<script>
+(()=>{
+ const steps=[...document.querySelectorAll('.motion-step')];
+ const frame=document.querySelector('.motion-visual-frame');
+ const image=document.querySelector('#motion-story-image');
+ const title=document.querySelector('.motion-visual-title');
+ const label=document.querySelector('.motion-visual-label');
+ const index=document.querySelector('.motion-visual-index');
+ const bars=[...document.querySelectorAll('.motion-visual-progress i')];
+ if(!steps.length||!frame||!image)return;
+ let active=-1,swapTimer=0;
+ const activate=(step)=>{
+   const n=Number(step.dataset.step); if(n===active)return; active=n;
+   steps.forEach(el=>el.classList.toggle('is-active',el===step));
+   frame.classList.add('is-changing'); clearTimeout(swapTimer);
+   swapTimer=setTimeout(()=>{
+     image.src=step.dataset.image;
+     image.alt=step.dataset.title;
+     title.textContent=step.dataset.title;
+     label.textContent=step.dataset.label;
+     index.textContent=String(n+1).padStart(2,'0')+' / 03';
+     bars.forEach((bar,i)=>bar.classList.toggle('is-active',i===n));
+     requestAnimationFrame(()=>frame.classList.remove('is-changing'));
+   },180);
+ };
+ const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{if(entry.isIntersecting)activate(entry.target)});
+ },{rootMargin:'-38% 0px -38% 0px',threshold:0});
+ steps.forEach(step=>observer.observe(step));
+})();
+(()=>{
+ const reveal=document.querySelectorAll('.reveal-up');
+ if(!('IntersectionObserver'in window)){reveal.forEach(el=>el.classList.add('is-in'));return;}
+ const io=new IntersectionObserver(entries=>entries.forEach(entry=>{
+   if(entry.isIntersecting){entry.target.classList.add('is-in');io.unobserve(entry.target);}
+ }),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+ reveal.forEach(el=>io.observe(el));
+})();
+</script>
+
+
+
+
+
+<script id="gsi-v9-motion">
+(()=>{
+ const root=document.documentElement;
+ const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const progress=document.createElement('div');progress.className='gsi-scroll-progress';progress.innerHTML='<span></span>';document.body.appendChild(progress);
+ const bar=progress.firstElementChild;
+ root.classList.add('gsi-motion-ready');
+ const updateProgress=()=>{
+   const max=document.documentElement.scrollHeight-window.innerHeight;
+   const amount=max>0?window.scrollY/max:0;
+   bar.style.transform='scaleX('+Math.max(0,Math.min(1,amount))+')';
+ };
+ updateProgress();window.addEventListener('scroll',updateProgress,{passive:true});window.addEventListener('resize',updateProgress);
+ if(reduce||!('IntersectionObserver' in window)){root.classList.remove('gsi-motion-ready');return;}
+ const revealTargets=[
+   ...document.querySelectorAll('.about-split .section-heading,.about-copy,.experience-copy,.section-heading.wide,.motion-story-head,.positioning-inner,.approach .section-heading,.contact-inner')
+ ];
+ revealTargets.forEach(el=>el.classList.add('gsi-reveal'));
+ const cards=[...document.querySelectorAll('.visual-cap-grid .cap-card')];
+ const approach=document.querySelector('.approach-line');
+ const io=new IntersectionObserver(entries=>entries.forEach(entry=>{
+   if(!entry.isIntersecting)return;
+   const el=entry.target;
+   if(el.classList.contains('cap-card'))el.classList.add('is-revealed');
+   else if(el.classList.contains('approach-line'))el.classList.add('gsi-line-in');
+   else el.classList.add('gsi-in');
+   io.unobserve(el);
+ }),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
+ [...cards,...revealTargets,...(approach?[approach]:[])].forEach(el=>io.observe(el));
+ // Count the experience figure once, only when it enters view.
+ const count=document.querySelector('.experience-years strong');
+ if(count){
+   const target=25;let started=false;
+   const countObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+     if(!entry.isIntersecting||started)return;started=true;countObserver.disconnect();
+     const start=performance.now(),duration=1250;
+     const tick=now=>{const p=Math.min(1,(now-start)/duration);const eased=1-Math.pow(1-p,3);count.firstChild.nodeValue=String(Math.round(target*eased));if(p<1)requestAnimationFrame(tick);else count.firstChild.nodeValue=String(target);};
+     count.firstChild.nodeValue='0';requestAnimationFrame(tick);
+   }),{threshold:.7});countObserver.observe(count);
+ }
+ // A restrained parallax drift in the hero and event close; no layout movement.
+ let raf=0;
+ const parallax=()=>{
+   raf=0;const y=window.scrollY;
+   const hero=document.querySelector('.hero-slide.active');
+   if(hero&&y<window.innerHeight*1.2)hero.style.setProperty('--v9-hero-y',(y*.12).toFixed(1)+'px');
+   const event=document.querySelector('.event-close');
+   if(event){const r=event.getBoundingClientRect();if(r.bottom>0&&r.top<window.innerHeight){const offset=(window.innerHeight-r.top)*.035;event.querySelector('.event-close-image')?.style.setProperty('--v9-event-y',offset.toFixed(1)+'px');}}
+ };
+ window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(parallax)},{passive:true});parallax();
+})();
+</script>
+
+</body>
+</html>
